@@ -1,0 +1,281 @@
+﻿store_code,city,store_name,branch,region,region_code,source
+62700,Riyadh,Az Zahra,62700 - Az Zahra,Central A,CA,Branch.xlsx / Dominos
+62701,Riyadh,Al Mohammadiyah,62701 - Al Mohammadiyah,Central A,CA,Branch.xlsx / Dominos
+62702,Riyadh,Al Mathar Ash Shamali,62702 - Al Mathar Ash Shamali,Central A,CA,Branch.xlsx / Dominos
+62703,Al Dammam,Al Faisaliyah,62703 - Al Faisaliyah,Eastern A,EA,Branch.xlsx / Dominos
+62704,Al Khobar,Al Khobar Al Shamalia,62704 - Al Khobar Al Shamalia,Eastern B,EB,Branch.xlsx / Dominos
+62705,Al Dhahran,Doha Al Janubiyah,62705 - Doha Al Janubiyah,Eastern B,EB,Branch.xlsx / Dominos
+62706,Riyadh,Al Andalus,62706 - Al Andalus,Central B,CB,Branch.xlsx / Dominos
+62707,Jeddah,As Salamah,62707 - As Salamah,Western C,WC,Branch.xlsx / Dominos
+62708,Riyadh,Umm Al Hamam Al Gharbi,62708 - Umm Al Hamam Al Gharbi,Central A,CA,Branch.xlsx / Dominos
+62709,Jeddah,Ash Shati,62709 - Ash Shati,Western A,WA,Branch.xlsx / Dominos
+62710,Jeddah,An Nuzhah,62710 - An Nuzhah,Western C,WC,Branch.xlsx / Dominos
+62711,Al Khobar,Al Aqrabiyah,62711 - Al Aqrabiyah,Eastern B,EB,Branch.xlsx / Dominos
+62712,Jeddah,Aziziyah,62712 - Aziziyah,Western A,WA,Branch.xlsx / Dominos
+62713,Mecca,Al shuhada,62713 - Al shuhada,Western D,WD,Branch.xlsx / Dominos
+62714,Riyadh,Ar Rayyan,62714 - Ar Rayyan,Central B,CB,Branch.xlsx / Dominos
+62715,Al Dammam,Muhammed Ibn Saud,62715 - Muhammed Ibn Saud,Eastern A,EA,Branch.xlsx / Dominos
+62718,Al Jubail,Jubail Int'l Market,62718 - Jubail Int'l Market,Eastern A,EA,Branch.xlsx / Dominos
+62723,Jeddah,Al Safa,62723 - Al Safa,Western C,WC,Branch.xlsx / Dominos
+62725,Mecca,Al-Aziziyah,62725 - Al-Aziziyah,Western D,WD,Branch.xlsx / Dominos
+62726,Jeddah,Al-Ruwais,62726 - Al-Ruwais,Western A,WA,Branch.xlsx / Dominos
+62727,Al Jubail,,62727 - Unnamed store,Eastern A,EA,Branch.xlsx / Dominos
+62728,Al Qatif,Al Khamisah,62728 - Al Khamisah,Eastern A,EA,Branch.xlsx / Dominos
+62729,Jeddah,Mishrifah,62729 - Mishrifah,Western A,WA,Branch.xlsx / Dominos
+62730,Taif,Al-Taif,62730 - Al-Taif,Western D,WD,Branch.xlsx / Dominos
+62732,Al Khobar,Ar Rakah Al Janubiyah,62732 - Ar Rakah Al Janubiyah,Eastern B,EB,Branch.xlsx / Dominos
+62735,Riyadh,Ghirnatah,62735 - Ghirnatah,Central B,CB,Branch.xlsx / Dominos
+62736,Medina,Bir Uthman,62736 - Bir Uthman,Western B,WB,Branch.xlsx / Dominos
+62737,Riyadh,As Suwaidi,62737 - As Suwaidi,Central C,CC,Branch.xlsx / Dominos
+62740,Jeddah,Al Fayha'a,62740 - Al Fayha'a,Western A,WA,Branch.xlsx / Dominos
+62741,Riyadh,Ar Rawabi,62741 - Ar Rawabi,Central B,CB,Branch.xlsx / Dominos
+62742,Unayzah,Shikhah,62742 - Shikhah,Northern,,Branch.xlsx / Dominos
+62745,Jeddah,Al Samer,62745 - Al Samer,Western A,WA,Branch.xlsx / Dominos
+62746,Riyadh,2nd Industrial Area,62746 - 2nd Industrial Area,Central C,CC,Branch.xlsx / Dominos
+62747,Al Dammam,Ar Rayyan,62747 - Ar Rayyan,Eastern A,EA,Branch.xlsx / Dominos
+62748,Riyadh,Al Maseef,62748 - Al Maseef,Central A,CA,Branch.xlsx / Dominos
+62749,Al Khobar,Al Khobar Al Janubiyah,62749 - Al Khobar Al Janubiyah,Eastern B,EB,Branch.xlsx / Dominos
+62750,Riyadh,Al Khaleej,62750 - Al Khaleej,Central B,CB,Branch.xlsx / Dominos
+62751,Mecca,Al-Awali,62751 - Al-Awali,Western D,WD,Branch.xlsx / Dominos
+62752,Riyadh,Ar Rabwah,62752 - Ar Rabwah,Central A,CA,Branch.xlsx / Dominos
+62753,Jeddah,Al Sulaymaniyah,62753 - Al Sulaymaniyah,Western A,WA,Branch.xlsx / Dominos
+62754,Medina,Ash Shuraybat,62754 - Ash Shuraybat,Western B,WB,Branch.xlsx / Dominos
+62755,Medina,Ad Difa,62755 - Ad Difa,Western B,WB,Branch.xlsx / Dominos
+62756,Riyadh,As Sahafah,62756 - As Sahafah,Central D,CD,Branch.xlsx / Dominos
+62757,Yanbu,Al Amarah,62757 - Al Amarah,Western B,WB,Branch.xlsx / Dominos
+62758,Riyadh,Al Wurud,62758 - Al Wurud,Central A,CA,Branch.xlsx / Dominos
+62759,Buraydah,As Safra,62759 - As Safra,Northern,,Branch.xlsx / Dominos
+62760,Mecca,Al-Nowaria,62760 - Al-Nowaria,Western D,WD,Branch.xlsx / Dominos
+62761,Riyadh,Al Murabba,62761 - Al Murabba,Central A,CA,Branch.xlsx / Dominos
+62763,Riyadh,Dhahrat Al Badi'Ah,62763 - Dhahrat Al Badi'Ah,Central C,CC,Branch.xlsx / Dominos
+62764,Buraydah,Nahda,62764 - Nahda,Northern,,Branch.xlsx / Dominos
+62765,Al Hofuf,Al Omairiyah,62765 - Al Omairiyah,Eastern B,EB,Branch.xlsx / Dominos
+62766,Mecca,Al-Rusaif,62766 - Al-Rusaif,Western D,WD,Branch.xlsx / Dominos
+62767,Jeddah,Al Amir Fawwaz Al Junoobi,62767 - Al Amir Fawwaz Al Junoobi,Western A,WA,Branch.xlsx / Dominos
+62768,Al Mubarraz,Al Yarmuk,62768 - Al Yarmuk,Eastern B,EB,Branch.xlsx / Dominos
+62769,Jeddah,Al Murjan,62769 - Al Murjan,Western C,WC,Branch.xlsx / Dominos
+62770,Jeddah,Al Andalus,62770 - Al Andalus,Western A,WA,Branch.xlsx / Dominos
+62771,Yanbu,Al Bathnah,62771 - Al Bathnah,Western B,WB,Branch.xlsx / Dominos
+62772,Riyadh,Al Hamra,62772 - Al Hamra,Central B,CB,Branch.xlsx / Dominos
+62773,Riyadh,Al Muntazah,62773 - Al Muntazah,Central C,CC,Branch.xlsx / Dominos
+62775,Riyadh,Ash Shifa,62775 - Ash Shifa,Central C,CC,Branch.xlsx / Dominos
+62776,AlRass,Ar Rass,62776 - Ar Rass,Northern,,Branch.xlsx / Dominos
+62777,AlMithnab,Al Mithnab,62777 - Al Mithnab,Northern,,Branch.xlsx / Dominos
+62780,Jeddah,Al Baghdadiyah Al Gharbiyah,62780 - Al Baghdadiyah Al Gharbiyah,Western A,WA,Branch.xlsx / Dominos
+62781,Riyadh,Al Mansourah,62781 - Al Mansourah,Central C,CC,Branch.xlsx / Dominos
+62782,Jeddah,As Salamah 2,62782 - As Salamah 2,Western C,WC,Branch.xlsx / Dominos
+62783,Jeddah,Al Safa 2,62783 - Al Safa 2,Western A,WA,Branch.xlsx / Dominos
+62784,Riyadh,An Narjis,62784 - An Narjis,Central D,CD,Branch.xlsx / Dominos
+62785,Tabuk,Al Aziziyah Al Jadidah,62785 - Al Aziziyah Al Jadidah,Western B,WB,Branch.xlsx / Dominos
+62786,Al Dammam,Al Athir,62786 - Al Athir,Eastern A,EA,Branch.xlsx / Dominos
+62787,Riyadh,Ad Diriyah,62787 - Ad Diriyah,Central D,CD,Branch.xlsx / Dominos
+62788,Riyadh,Al Aziziyah,62788 - Al Aziziyah,Central C,CC,Branch.xlsx / Dominos
+62789,Riyadh,Al Izdihar,62789 - Al Izdihar,Central A,CA,Branch.xlsx / Dominos
+62790,Taif,,62790 - Unnamed store,Western D,WD,Branch.xlsx / Dominos
+62791,Riyadh,Irqah,62791 - Irqah,Central A,CA,Branch.xlsx / Dominos
+62792,Riyadh,Badr,62792 - Badr,Central C,CC,Branch.xlsx / Dominos
+62793,Al Hofuf,AL MAZROOA,62793 - AL MAZROOA,Eastern B,EB,Branch.xlsx / Dominos
+62794,Hail,Az Zibarah,62794 - Az Zibarah,Northern,,Branch.xlsx / Dominos
+62795,Riyadh,An Nasim Al Gharbi,62795 - An Nasim Al Gharbi,Central B,CB,Branch.xlsx / Dominos
+62796,Jeddah,Ar Rehab,62796 - Ar Rehab,Western A,WA,Branch.xlsx / Dominos
+62797,Riyadh,Al Yasmin,62797 - Al Yasmin,Central D,CD,Branch.xlsx / Dominos
+62798,Jeddah,Al Hamadaniyyah,62798 - Al Hamadaniyyah,Western C,WC,Branch.xlsx / Dominos
+62799,Mecca,Al-Shawaqiah,62799 - Al-Shawaqiah,Western D,WD,Branch.xlsx / Dominos
+62800,Riyadh,Ishbiliyah,62800 - Ishbiliyah,Central B,CB,Branch.xlsx / Dominos
+62801,Mecca,Al-Shariah,62801 - Al-Shariah,Western D,WD,Branch.xlsx / Dominos
+62802,Riyadh,Tuwaiq,62802 - Tuwaiq,Central C,CC,Branch.xlsx / Dominos
+62803,Riyadh,Hittin,62803 - Hittin,Central D,CD,Branch.xlsx / Dominos
+62805,Al Hofuf,Al Salmaniyah North,62805 - Al Salmaniyah North,Eastern B,EB,Branch.xlsx / Dominos
+62806,Al Khobar,Al Jisr,62806 - Al Jisr,Eastern B,EB,Branch.xlsx / Dominos
+62809,Riyadh,Al Rabi,62809 - Al Rabi,Central D,CD,Branch.xlsx / Dominos
+62811,AlBukayriyah,Al Bukayriyah,62811 - Al Bukayriyah,Northern,,Branch.xlsx / Dominos
+62812,Riyadh,Al Nadwa,62812 - Al Nadwa,Central B,CB,Branch.xlsx / Dominos
+62813,Riyadh,Al Khuzama,62813 - Al Khuzama,Central C,CC,Branch.xlsx / Dominos
+62814,Rabigh,Rabigh,62814 - Rabigh,Western B,WB,Branch.xlsx / Dominos
+62815,Al Dammam,Ash Shati Ash Sharqi,62815 - Ash Shati Ash Sharqi,Eastern A,EA,Branch.xlsx / Dominos
+62816,Al Dammam,Al Faisaliyah 2,62816 - Al Faisaliyah 2,Eastern A,EA,Branch.xlsx / Dominos
+62817,Riyadh,Sasco Airport Road,62817 - Sasco Airport Road,Central D,CD,Branch.xlsx / Dominos
+62819,Riyadh,Sasco Kilo 154,62819 - Sasco Kilo 154,Central C,CC,Branch.xlsx / Dominos
+62820,Riyadh,Al Aarid,62820 - Al Aarid,Central D,CD,Branch.xlsx / Dominos
+62821,Al Jubail,Al Hijaz,62821 - Al Hijaz,Eastern A,EA,Branch.xlsx / Dominos
+62822,Jeddah,Al Marwah,62822 - Al Marwah,Western C,WC,Branch.xlsx / Dominos
+62823,Riyadh,Tuwaiq 2,62823 - Tuwaiq 2,Central C,CC,Branch.xlsx / Dominos
+62824,Mecca,Buhayrat,62824 - Buhayrat,Western D,WD,Branch.xlsx / Dominos
+62825,Hafar Al Batin,Hafar Albaten,62825 - Hafar Albaten,Eastern A,EA,Branch.xlsx / Dominos
+62826,Tabuk,Al Muruj,62826 - Al Muruj,Western B,WB,Branch.xlsx / Dominos
+62828,Jeddah,Taiba,62828 - Taiba,Western C,WC,Branch.xlsx / Dominos
+62829,Riyadh,An Nahdah,62829 - An Nahdah,Central B,CB,Branch.xlsx / Dominos
+62830,Riyadh,An Nakheel,62830 - An Nakheel,Central A,CA,Branch.xlsx / Dominos
+62832,Riyadh,At Taawun,62832 - At Taawun,Central A,CA,Branch.xlsx / Dominos
+62833,Jeddah,Khulais,62833 - Khulais,Western C,WC,Branch.xlsx / Dominos
+62834,Riyadh,Al Fayha,62834 - Al Fayha,Central B,CB,Branch.xlsx / Dominos
+62835,Riyadh,Thumamah,62835 - Thumamah,Central D,CD,Branch.xlsx / Dominos
+62836,AlDawadmi,Al Duwadmi,62836 - Al Duwadmi,Northern,,Branch.xlsx / Dominos
+62838,Riyadh,Ar Rabi 2,62838 - Ar Rabi 2,Central D,CD,Branch.xlsx / Dominos
+62839,Riyadh,Al Nuzha,62839 - Al Nuzha,Central A,CA,Branch.xlsx / Dominos
+62840,Al Jubail,Al Wahah,62840 - Al Wahah,Eastern A,EA,Branch.xlsx / Dominos
+62841,Riyadh,Al Wahah,62841 - Al Wahah,Central A,CA,Branch.xlsx / Dominos
+62842,Al Dammam,1st Industrial City,62842 - 1st Industrial City,Eastern A,EA,Branch.xlsx / Dominos
+62844,Riyadh,Al Muruj,62844 - Al Muruj,Central A,CA,Branch.xlsx / Dominos
+62845,Jeddah,Ar Rabwah,62845 - Ar Rabwah,Western C,WC,Branch.xlsx / Dominos
+62846,Riyadh,Ar Rabwah 2,62846 - Ar Rabwah 2,Central A,CA,Branch.xlsx / Dominos
+62847,Riyadh,Al Khaleej 2,62847 - Al Khaleej 2,Central B,CB,Branch.xlsx / Dominos
+62848,Riyadh,Al Uraija Al Gharbiyah,62848 - Al Uraija Al Gharbiyah,Central C,CC,Branch.xlsx / Dominos
+62849,Riyadh,Qurtubah,62849 - Qurtubah,Central D,CD,Branch.xlsx / Dominos
+62850,Riyadh,Az Zahrah,62850 - Az Zahrah,Central C,CC,Branch.xlsx / Dominos
+62851,Al Dhahran,Al Qusur,62851 - Al Qusur,Eastern B,EB,Branch.xlsx / Dominos
+62853,Mecca,zayidi,62853 - zayidi,Western D,WD,Branch.xlsx / Dominos
+62854,Riyadh,Al Manar,62854 - Al Manar,Central B,CB,Branch.xlsx / Dominos
+62855,Jeddah,Al Ajaweed,62855 - Al Ajaweed,Western A,WA,Branch.xlsx / Dominos
+62856,Riyadh,Al Malqa,62856 - Al Malqa,Central D,CD,Branch.xlsx / Dominos
+62857,Riyadh,Al Yasmin 2,62857 - Al Yasmin 2,Central D,CD,Branch.xlsx / Dominos
+62858,Riyadh,Al Qadisiyah,62858 - Al Qadisiyah,Central B,CB,Branch.xlsx / Dominos
+62859,Riyadh,Ar Rawdah,62859 - Ar Rawdah,Central B,CB,Branch.xlsx / Dominos
+62860,Riyadh,Al Maazer,62860 - Al Maazer,Central A,CA,Branch.xlsx / Dominos
+62861,Jeddah,Obhur Al-Shamaliyah,62861 - Obhur Al-Shamaliyah,Western C,WC,Branch.xlsx / Dominos
+62862,Riyadh,Al Wadi,62862 - Al Wadi,Central D,CD,Branch.xlsx / Dominos
+62863,Riyadh,Al Fakhiriya,62863 - Al Fakhiriya,Central C,CC,Branch.xlsx / Dominos
+62864,Riyadh,As Salam,62864 - As Salam,Central B,CB,Branch.xlsx / Dominos
+62865,Riyadh,Laban,62865 - Laban,Central C,CC,Branch.xlsx / Dominos
+62866,Yanbu,Al Jamiyah Al Arabiyah,62866 - Al Jamiyah Al Arabiyah,Western B,WB,Branch.xlsx / Dominos
+62867,Riyadh,Al Hazm,62867 - Al Hazm,Central C,CC,Branch.xlsx / Dominos
+62868,Al Khobar,Al Khuzama,62868 - Al Khuzama,Eastern B,EB,Branch.xlsx / Dominos
+62869,Al Dammam,Al Aziziyah,62869 - Al Aziziyah,Eastern A,EA,Branch.xlsx / Dominos
+62870,Al Dammam,An Nur,62870 - An Nur,Eastern A,EA,Branch.xlsx / Dominos
+62871,Saihat,Al Zuhur,62871 - Al Zuhur,Eastern A,EA,Branch.xlsx / Dominos
+62872,Riyadh,Al Badiah,62872 - Al Badiah,Central C,CC,Branch.xlsx / Dominos
+62873,Riyadh,Al Quds,62873 - Al Quds,Central B,CB,Branch.xlsx / Dominos
+62874,Hail,An Naqrah,62874 - An Naqrah,Northern,,Branch.xlsx / Dominos
+62875,Riyadh,Al Olaya,62875 - Al Olaya,Central A,CA,Branch.xlsx / Dominos
+62876,Riyadh,An Nahdah 2,62876 - An Nahdah 2,Central B,CB,Branch.xlsx / Dominos
+62877,Riyadh,Dhahrat Laban,62877 - Dhahrat Laban,Central C,CC,Branch.xlsx / Dominos
+62879,Al Khobar,Olaya,62879 - Olaya,Eastern B,EB,Branch.xlsx / Dominos
+62881,Jeddah,Al Bawadi,62881 - Al Bawadi,Western C,WC,Branch.xlsx / Dominos
+62882,Buraydah,An Nasim,62882 - An Nasim,Northern,,Branch.xlsx / Dominos
+62883,Buraydah,Ash Shammas,62883 - Ash Shammas,Northern,,Branch.xlsx / Dominos
+62884,Jeddah,,62884 - Unnamed store,Western A,WA,Branch.xlsx / Dominos
+62885,Taif,,62885 - Unnamed store,Western D,WD,Branch.xlsx / Dominos
+62886,Riyadh,As Sulimaniyah,62886 - As Sulimaniyah,Central A,CA,Branch.xlsx / Dominos
+62887,Medina,King Fahad,62887 - King Fahad,Western B,WB,Branch.xlsx / Dominos
+62889,Unayzah,Al Faydah,62889 - Al Faydah,Northern,,Branch.xlsx / Dominos
+62890,Al Dammam,Abdullah Fuad,62890 - Abdullah Fuad,Eastern A,EA,Branch.xlsx / Dominos
+62891,Riyadh,As Sulimaniyah 2,62891 - As Sulimaniyah 2,Central A,CA,Branch.xlsx / Dominos
+62892,Riyadh,Ishbiliyah 2,62892 - Ishbiliyah 2,Central B,CB,Branch.xlsx / Dominos
+62893,Al Mubarraz,Al Salam 2nd,62893 - Al Salam 2nd,Eastern B,EB,Branch.xlsx / Dominos
+62894,Al Badayea,Al Badayea,62894 - Al Badayea,Northern,,Branch.xlsx / Dominos
+62895,Al Dammam,Al Mazruiyah,62895 - Al Mazruiyah,Eastern A,EA,Branch.xlsx / Dominos
+62896,Riyadh,Al Ghurub,62896 - Al Ghurub,Central C,CC,Branch.xlsx / Dominos
+62897,Hail,Al Jamiein,62897 - Al Jamiein,Northern,,Branch.xlsx / Dominos
+62898,Medina,Al Aridh,62898 - Al Aridh,Western B,WB,Branch.xlsx / Dominos
+62901,Al Dammam,Al Hamra,62901 - Al Hamra,Eastern A,EA,Branch.xlsx / Dominos
+62902,Riyadh,As Suwaidi Al Gharabi,62902 - As Suwaidi Al Gharabi,Central C,CC,Branch.xlsx / Dominos
+62903,Riyadh,As Sulay,62903 - As Sulay,Central B,CB,Branch.xlsx / Dominos
+62905,Riyadh,King Fahad,62905 - King Fahad,Central A,CA,Branch.xlsx / Dominos
+62907,Buraydah,Al Rayan,62907 - Al Rayan,Northern,,Branch.xlsx / Dominos
+62908,Al Jubail,Naraiyah,62908 - Naraiyah,Eastern A,EA,Branch.xlsx / Dominos
+62909,Medina,Ad Difa 2,62909 - Ad Difa 2,Western B,WB,Branch.xlsx / Dominos
+62910,Jeddah,Al Khalidiyyah,62910 - Al Khalidiyyah,Western A,WA,Branch.xlsx / Dominos
+62911,Riyadh,Al Malqa 2,62911 - Al Malqa 2,Central D,CD,Branch.xlsx / Dominos
+62912,Riyadh,Al mugharrazat,62912 - Al mugharrazat,Central A,CA,Branch.xlsx / Dominos
+62913,Riyadh,Al Munsiyah,62913 - Al Munsiyah,Central D,CD,Branch.xlsx / Dominos
+62914,Riyadh,An Nasim Al Gharbi 2,62914 - An Nasim Al Gharbi 2,Central B,CB,Branch.xlsx / Dominos
+62915,Riyadh,Mansourah,62915 - Mansourah,Central C,CC,Branch.xlsx / Dominos
+62916,Al Dammam,As Salam,62916 - As Salam,Eastern A,EA,Branch.xlsx / Dominos
+62918,Mecca,batha quraish,62918 - batha quraish,Western D,WD,Branch.xlsx / Dominos
+62919,Riyadh,Badr 2,62919 - Badr 2,Central C,CC,Branch.xlsx / Dominos
+62920,Riyadh,Umm Al Hamam Al Gharbi 2,62920 - Umm Al Hamam Al Gharbi 2,Central A,CA,Branch.xlsx / Dominos
+62921,Al Khobar,Ar Rakah Ash Shamaliyah,62921 - Ar Rakah Ash Shamaliyah,Eastern B,EB,Branch.xlsx / Dominos
+62922,Riyadh,Ishbiliyah 3,62922 - Ishbiliyah 3,Central B,CB,Branch.xlsx / Dominos
+62923,Riyadh,Al Yarmuk,62923 - Al Yarmuk,Central B,CB,Branch.xlsx / Dominos
+62924,Riyadh,Al Aqiq,62924 - Al Aqiq,Central D,CD,Branch.xlsx / Dominos
+62925,Riyadh,Al Muzahimiyah,62925 - Al Muzahimiyah,Central C,CC,Branch.xlsx / Dominos
+62926,Al Dammam,As Safa,62926 - As Safa,Eastern B,EB,Branch.xlsx / Dominos
+62927,Jeddah,Al Zahra,62927 - Al Zahra,Western C,WC,Branch.xlsx / Dominos
+62929,Jeddah,Al Faisaliyyah,62929 - Al Faisaliyyah,Western C,WC,Branch.xlsx / Dominos
+62931,Riyadh,Al Malaz,62931 - Al Malaz,Central A,CA,Branch.xlsx / Dominos
+62932,Buraydah,Al Ufuq,62932 - Al Ufuq,Northern,,Branch.xlsx / Dominos
+62933,Riyadh,Al Burj,62933 - Al Burj,Central C,CC,Branch.xlsx / Dominos
+62934,Al Khobar,Al Tahliyah,62934 - Al Tahliyah,Eastern B,EB,Branch.xlsx / Dominos
+62935,Riyadh,Al Uraija Al Wusta,62935 - Al Uraija Al Wusta,Central C,CC,Branch.xlsx / Dominos
+62936,Taif,Faisaliyah,62936 - Faisaliyah,Western D,WD,Branch.xlsx / Dominos
+62938,Al Khobar,Thuqbah,62938 - Thuqbah,Eastern B,EB,Branch.xlsx / Dominos
+62940,Riyadh,An Narjis 2,62940 - An Narjis 2,Central D,CD,Branch.xlsx / Dominos
+62941,Taif,Halaqa,62941 - Halaqa,Western D,WD,Branch.xlsx / Dominos
+62942,Taif,Hawayiah,62942 - Hawayiah,Western D,WD,Branch.xlsx / Dominos
+62944,Al Dammam,Al Manar,62944 - Al Manar,Eastern A,EA,Branch.xlsx / Dominos
+62946,Riyadh,Al Ghadir,62946 - Al Ghadir,Central D,CD,Branch.xlsx / Dominos
+62947,Jeddah,Ar Rabwah 2,62947 - Ar Rabwah 2,Western C,WC,Branch.xlsx / Dominos
+62948,Jeddah,Madaen Al Fahd 2,62948 - Madaen Al Fahd 2,Western A,WA,Branch.xlsx / Dominos
+62949,Jeddah,Al Marwah 2,62949 - Al Marwah 2,Western C,WC,Branch.xlsx / Dominos
+62950,Jeddah,Abruq Ar Rughamah,62950 - Abruq Ar Rughamah,Western A,WA,Branch.xlsx / Dominos
+62951,Mecca,Jable Noor,62951 - Jable Noor,Western D,WD,Branch.xlsx / Dominos
+62952,Mecca,,62952 - Unnamed store,Western D,WD,Branch.xlsx / Dominos
+62953,Jeddah,An Naseem,62953 - An Naseem,Western A,WA,Branch.xlsx / Dominos
+62954,Jeddah,Al Tawfeeq,62954 - Al Tawfeeq,Western A,WA,Branch.xlsx / Dominos
+62955,Jeddah,Al Naeem,62955 - Al Naeem,Western C,WC,Branch.xlsx / Dominos
+62957,Jeddah,Al Sharafeyah,62957 - Al Sharafeyah,Western A,WA,Branch.xlsx / Dominos
+62958,Khamis Mushait,Tayyib Al Ism,62958 - Tayyib Al Ism,South,,Branch.xlsx / Dominos
+62959,Abha,Al Arin,62959 - Al Arin,South,,Branch.xlsx / Dominos
+62961,Jazan,Jazan,62961 - Jazan,South,,Branch.xlsx / Dominos
+62962,Mecca,Awali-2,62962 - Awali-2,Western D,WD,Branch.xlsx / Dominos
+62963,Mecca,Jamoom,62963 - Jamoom,Western D,WD,Branch.xlsx / Dominos
+62965,Khamis Mushait,Al Wessam,62965 - Al Wessam,South,,Branch.xlsx / Dominos
+62968,Khamis Mushait,Al Aziziyah,62968 - Al Aziziyah,South,,Branch.xlsx / Dominos
+62971,Ahad Rafidah,Ahad Rafidah,62971 - Ahad Rafidah,South,,Branch.xlsx / Dominos
+62973,Riyadh,Dhahrat Laban 2,62973 - Dhahrat Laban 2,Central C,CC,Branch.xlsx / Dominos
+62974,Tabuk,Ar Rawdhah,62974 - Ar Rawdhah,Western B,WB,Branch.xlsx / Dominos
+62975,Abha,Al Rabwah,62975 - Al Rabwah,South,,Branch.xlsx / Dominos
+62976,Al Dammam,Al Wahah,62976 - Al Wahah,Eastern A,EA,Branch.xlsx / Dominos
+62980,Abu Arish,Abu Arish,62980 - Abu Arish,South,,Branch.xlsx / Dominos
+62981,Mecca,Nuza,62981 - Nuza,Western D,WD,Branch.xlsx / Dominos
+62983,Al Jubail,Jalmudah,62983 - Jalmudah,Eastern A,EA,Branch.xlsx / Dominos
+62984,Wadi AlDawasir,Wadi Ad-Dawasir,62984 - Wadi Ad-Dawasir,South,,Branch.xlsx / Dominos
+62987,Taif,Wadi Waj,62987 - Wadi Waj,Western D,WD,Branch.xlsx / Dominos
+62988,Mecca,Subhani,62988 - Subhani,Western D,WD,Branch.xlsx / Dominos
+62989,Yanbu,Radwa,62989 - Radwa,Western B,WB,Branch.xlsx / Dominos
+62990,Riyadh,Ar Rimal,62990 - Ar Rimal,Central D,CD,Branch.xlsx / Dominos
+62991,Abha,Al Khalidiyah,62991 - Al Khalidiyah,South,,Branch.xlsx / Dominos
+62992,Taif,Wessam,62992 - Wessam,Western D,WD,Branch.xlsx / Dominos
+62993,Mecca,Sharia-2,62993 - Sharia-2,Western D,WD,Branch.xlsx / Dominos
+62994,Taif,Suhaily,62994 - Suhaily,Western D,WD,Branch.xlsx / Dominos
+62998,Mecca,Walyal Ahd,62998 - Walyal Ahd,Western D,WD,Branch.xlsx / Dominos
+63002,Riyadh,Qayrawan,63002 - Qayrawan,Central D,CD,Branch.xlsx / Dominos
+63003,Taif,AsSail,63003 - AsSail,Western D,WD,Branch.xlsx / Dominos
+63004,Riyadh,Al Dar Albaida,63004 - Al Dar Albaida,Central C,CC,Branch.xlsx / Dominos
+63006,Al Dammam,Al Nada,63006 - Al Nada,Eastern A,EA,Branch.xlsx / Dominos
+63007,Al Hofuf,Ash Shorooq,63007 - Ash Shorooq,Eastern B,EB,Branch.xlsx / Dominos
+63008,AlAhsa,Ar Rashidiyah,63008 - Ar Rashidiyah,Eastern B,EB,Branch.xlsx / Dominos
+63009,Tarut,Tarut,63009 - Tarut,Eastern A,EA,Branch.xlsx / Dominos
+63012,Taif,Um Alarad,63012 - Um Alarad,Western D,WD,Branch.xlsx / Dominos
+63014,Medina,Shuran,63014 - Shuran,Western B,WB,Branch.xlsx / Dominos
+63015,madina,Al Iha,63015 - Al Iha,Western B,WB,Branch.xlsx / Dominos
+63017,Riyadh,Laban 2,63017 - Laban 2,Central C,CC,Branch.xlsx / Dominos
+63018,Riyadh,Al Aarid2,63018 - Al Aarid2,Central D,CD,Branch.xlsx / Dominos
+63022,Riyadh al khabra,Riyadh al khabra,63022 - Riyadh al khabra,Northern,,Branch.xlsx / Dominos
+63023,AlRass,Al Awadh Boulevard,63023 - Al Awadh Boulevard,Northern,,Branch.xlsx / Dominos
+63024,Hail,Al Khuzama,63024 - Al Khuzama,Northern,,Branch.xlsx / Dominos
+63025,Al Dammam,Al Fursan,63025 - Al Fursan,Eastern A,EA,Branch.xlsx / Dominos
+63026,Al Khobar,Ash Shera'a,63026 - Ash Shera'a,Eastern B,EB,Branch.xlsx / Dominos
+63028,Unayzah,Al Wafa,63028 - Al Wafa,Northern,,Branch.xlsx / Dominos
+63029,Medina,Al Ranona 2,63029 - Al Ranona 2,Western B,WB,Branch.xlsx / Dominos
+63030,Jeddah,As Sawari,63030 - As Sawari,Western C,WC,Branch.xlsx / Dominos
+63031,Jeddah,Al Mohammadiyah,63031 - Al Mohammadiyah,Western C,WC,Branch.xlsx / Dominos
+63033,Riyadh,Al Quwayiyah,63033 - Al Quwayiyah,Central C,CC,Branch.xlsx / Dominos
+63034,Riyadh,Ar Rimal2,63034 - Ar Rimal2,Central D,CD,Branch.xlsx / Dominos
+63036,Al Hofuf,Al Hafouf South,63036 - Al Hafouf South,Eastern B,EB,Branch.xlsx / Dominos
+63037,Abha,Al Mahalah,63037 - Al Mahalah,South,,Branch.xlsx / Dominos
+63038,Al Dammam,Al Fakhriyyah,63038 - Al Fakhriyyah,Eastern A,EA,Branch.xlsx / Dominos
+63039,Jeddah,As Salhiyah,63039 - As Salhiyah,Western C,WC,Branch.xlsx / Dominos
+63042,Dhahran,Ajyal,63042 - Ajyal,Eastern B,EB,Branch.xlsx / Dominos
+63043,Tabuk,Al Safa,63043 - Al Safa,Western B,WB,Branch.xlsx / Dominos
+63044,Al Buqaiq,Buqayq,63044 - Buqayq,Eastern B,EB,Branch.xlsx / Dominos
+63045,Umloj,,63045 - Unnamed store,Western B,WB,Branch.xlsx / Dominos
+63046,Jeddah,Al Riyadh,63046 - Al Riyadh,Western C,WC,Branch.xlsx / Dominos
+63047,Jeddah,Al Fedeylah,63047 - Al Fedeylah,Western A,WA,Branch.xlsx / Dominos
+63048,Al Dammam,Aloruba,63048 - Aloruba,Eastern A,EA,Branch.xlsx / Dominos
+63049,Hafar Al Batin,Al Naifyiah,63049 - Al Naifyiah,Eastern A,EA,Branch.xlsx / Dominos
+63050,Medina,Almuthaineb,63050 - Almuthaineb,Western B,WB,Branch.xlsx / Dominos
+63051,Jeddah,Al Falah,63051 - Al Falah,Western C,WC,Branch.xlsx / Dominos
+63052,Rafha,Shukr,63052 - Shukr,South,,Branch.xlsx / Dominos
+63053,Riyadh,Al Janadriyah,63053 - Al Janadriyah,Central B,CB,Branch.xlsx / Dominos
+63054,Jeddah,Mraykh,63054 - Mraykh,Western A,WA,Branch.xlsx / Dominos

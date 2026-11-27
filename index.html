@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#102a3a" />
+  <meta name="description" content="Dash Logistics — From anywhere to any where. Interactive delivery operations intelligence." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=3.0.0" />
+  <title>Dash Logistics | From anywhere to any where</title>
+  <link rel="stylesheet" href="./styles.css?v=3.0.0" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="boot-overlay" id="bootOverlay" hidden aria-live="polite">
+      <div class="boot-card">
+        <div class="boot-spinner" aria-hidden="true"></div>
+        <div class="boot-title">Opening your workspace</div>
+        <div class="boot-message" id="bootMessage">Checking your account…</div>
+        <div class="boot-hint">Your workspace opens first. The 200,000+ historical orders load in the background with progress shown above.</div>
+      </div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M15 9h15c14 0 25 10 25 23S44 55 30 55H15z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M10 32h31m-10-10 10 10-10 10" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div><div class="brand-name">Dash Logistics</div><div class="brand-sub">FROM ANYWHERE TO ANY WHERE</div></div>
+      </div>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span><span>Overview</span></button>
+        <button class="nav-item" data-view="comparison"><span class="nav-icon">⇄</span><span>Period comparison</span></button>
+        <button class="nav-item" data-view="report"><span class="nav-icon">▤</span><span>Weekly report detail</span></button>
+      </nav>
+      <div class="nav-caption entity-caption">PERFORMANCE BREAKDOWN</div>
+      <nav class="main-nav" aria-label="Entity analysis">
+        <button class="nav-item" data-view="brands"><span class="nav-icon">▦</span><span>Brands & restaurants</span><span class="nav-count" id="brandCount">0</span></button>
+        <button class="nav-item" data-view="companies"><span class="nav-icon">⇢</span><span>Delivery companies</span><span class="nav-count" id="companyCount">0</span></button>
+        <button class="nav-item" data-view="branches"><span class="nav-icon">⌖</span><span>Branches</span><span class="nav-count" id="branchCount">0</span></button>
+        <button class="nav-item" data-view="drivers"><span class="nav-icon">♙</span><span>Drivers</span><span class="nav-count" id="driverCount">0</span></button>
+      </nav>
+      <div class="nav-caption">ANALYSIS & REPORTING</div>
+      <nav class="main-nav">
+        <button class="nav-item" data-view="custom"><span class="nav-icon">⌘</span><span>Custom analysis</span></button>
+        <button class="nav-item" data-view="builder"><span class="nav-icon">▧</span><span>Report builder & export</span></button>
+        <button class="nav-item" data-view="review"><span class="nav-icon">✓</span><span>Review workspace</span></button>
+      </nav>
+      <div class="nav-caption">DATA MANAGEMENT</div>
+      <nav class="main-nav">
+        <button class="nav-item admin-only" data-view="data"><span class="nav-icon">⇧</span><span>Data & uploads</span><span class="nav-dot" id="dataDot"></span></button>
+        <button class="nav-item admin-only" data-view="admin"><span class="nav-icon">⚙</span><span>Admin & setup</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="storage-card"><div class="storage-icon">▤</div><div><strong>Private local database</strong><small>SQLite · shared on this server</small></div><span class="status-pulse"></span></div>
+        <div class="sidebar-foot">DASH LOGISTICS <span>·</span> PERFORMANCE 1.0</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><button class="mobile-menu" id="mobileMenu" aria-label="Toggle navigation">☰</button><span>Dash Logistics</span></div>
+        <div class="breadcrumbs"><span>Workspace</span><b>/</b><strong id="breadcrumbCurrent">Overview</strong></div>
+        <div class="top-actions">
+          <div class="data-status"><span class="status-pulse"></span><span id="topDataStatus">No data imported</span></div>
+          <span class="role-pill" id="rolePill">—</span>
+          <button class="button button-quiet button-sm" id="changePasswordBtn" title="Change password">Password</button>
+          <button class="button button-quiet button-sm" id="logoutBtn">Sign out</button>
+          <button class="button button-primary button-sm admin-only" id="topUpload"><span>＋</span> Upload CSV</button>
+        </div>
+      </header>
+
+      <section class="filterbar" id="globalFilters">
+        <div class="filter-heading"><span class="filter-symbol">▽</span><span>FILTERS</span></div>
+        <label class="filter-control date-control"><span>Date from</span><input type="date" id="filterFrom" /></label>
+        <label class="filter-control date-control"><span>Date to</span><input type="date" id="filterTo" /></label>
+        <label class="filter-control hour-control"><span>Created hour</span><div class="hour-range"><select id="filterHourFrom" aria-label="Created hour from"></select><i>—</i><select id="filterHourTo" aria-label="Created hour to"></select></div></label>
+        <label class="filter-control"><span>Brand</span><select id="filterBrand"><option value="">All brands</option></select></label>
+        <label class="filter-control"><span>Delivery company</span><select id="filterCompany"><option value="">All companies</option></select></label>
+        <label class="filter-control"><span>Branch</span><select id="filterBranch"><option value="">All branches</option></select></label>
+        <label class="filter-control"><span>Driver</span><select id="filterDriver"><option value="">All drivers</option></select></label>
+        <label class="filter-control"><span>Order status</span><select id="filterStatus"><option value="">All statuses</option></select></label>
+        <button class="clear-filters" id="clearFilters" title="Clear filters">↺</button>
+      </section>
+
+      <div class="content-wrap">
+        <section class="page active" id="page-overview">
+          <div class="page-heading">
+            <div><div class="eyebrow">OPERATIONS / OVERVIEW</div><h1>Operational overview</h1><p class="page-subtitle" id="overviewSubtitle">Your delivery performance, at a glance.</p></div>
+            <div class="heading-meta"><span class="updated-label">LAST REFRESHED</span><strong id="lastRefreshed">—</strong><span class="date-chip" id="activeRangeChip">No date range</span></div>
+          </div>
+          <div class="kpi-grid" id="overviewKpis"></div>
+          <div class="section-row"><div><h2>Performance trends</h2><p>Daily order volume and fulfillment patterns</p></div><div class="section-actions"><span class="legend-dot"></span><span>Orders created</span></div></div>
+          <div class="chart-grid chart-grid-main">
+            <article class="panel chart-panel wide-chart"><div class="panel-head"><div><h3>Order volume</h3><span>Orders by creation date</span></div><span class="panel-tag">DAILY</span></div><div class="chart-canvas-wrap"><canvas id="ordersTrendChart" aria-label="Daily order volume chart"></canvas></div></article>
+            <article class="panel chart-panel"><div class="panel-head"><div><h3>Order status mix</h3><span>Distribution in selected period</span></div></div><div class="chart-canvas-wrap donut-wrap"><canvas id="statusChart" aria-label="Order status distribution chart"></canvas><div class="donut-center" id="statusDonutCenter"><strong>—</strong><span>orders</span></div></div><div class="chart-legend" id="statusLegend"></div></article>
+          </div>
+          <div class="section-row"><div><h2>Time-of-day analysis</h2><p>Every time bucket is assigned by order creation time</p></div><div class="section-actions"><span class="muted-note">Local time from createdAtTime</span></div></div>
+          <div class="chart-grid">
+            <article class="panel chart-panel"><div class="panel-head"><div><h3>Hourly order distribution</h3><span>Orders grouped by created hour</span></div><span class="panel-tag">24 HOURS</span></div><div class="chart-canvas-wrap"><canvas id="hourlyOrdersChart" aria-label="Hourly order distribution chart"></canvas></div></article>
+            <article class="panel chart-panel"><div class="panel-head"><div><h3>Hourly average delivery time</h3><span>Average duration for orders created in each hour</span></div><span class="panel-tag">MINUTES</span></div><div class="chart-canvas-wrap"><canvas id="hourlyDeliveryChart" aria-label="Hourly average delivery time chart"></canvas></div></article>
+          </div>
+          <div class="section-row"><div><h2>Actual arrival-time analysis</h2><p>Delivered milestone hour · selected orders are still filtered by their creation date and time</p></div><div class="section-actions"><span class="muted-note">Operational delivered timestamp</span></div></div>
+          <article class="panel chart-panel"><div class="panel-head"><div><h3>Delivered orders by arrival hour</h3><span>Uses delivered_timeDate / delivered_timeTime, not the global creation-time filter</span></div><span class="panel-tag">ARRIVAL HOUR</span></div><div class="chart-canvas-wrap"><canvas id="arrivalHourlyChart" aria-label="Delivered orders by actual arrival hour"></canvas></div></article>
+          <div class="section-row"><div><h2>Performance by partner</h2><p>Results for the active filter selection</p></div><button class="text-button" data-goto="companies">View all delivery companies →</button></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>DELIVERY COMPANY</th><th>ORDERS</th><th>DELIVERED</th><th>CANCEL RATE</th><th>AVG DELIVERY</th><th>SERVICE EFFICIENCY</th></tr></thead><tbody id="companyPerformanceTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Top brands</h2><p>Ranked by order volume</p></div><button class="text-button" data-goto="brands">Explore brands →</button></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>BRAND / RESTAURANT</th><th>ORDERS</th><th>DELIVERED</th><th>CANCELLED</th><th>AVG DELIVERY</th><th>CANCEL RATE</th></tr></thead><tbody id="brandPerformanceTable"></tbody></table></div></article>
+          <div class="footnote"><span>ⓘ</span> Time-based filters use <code>createdAtDate</code> and <code>createdAtTime</code> only. Stage durations are measured for the selected orders, even when a stage extends beyond the selected creation-time window.</div>
+        </section>
+
+        <section class="page" id="page-comparison">
+          <div class="page-heading"><div><div class="eyebrow">ANALYSIS / PERIOD COMPARISON</div><h1>Period comparison</h1><p class="page-subtitle">Compare two custom periods using order-level averages and recalculated rates.</p></div><div class="heading-meta"><span class="date-chip">A vs B · CUSTOM PERIODS</span></div></div>
+          <div class="panel compare-picker">
+            <div class="period-block"><div class="period-label"><span class="period-mark period-a"></span><div><strong>Period A</strong><small>Baseline period</small></div></div><div class="period-inputs"><label><span>From</span><input type="date" id="periodAFrom"></label><label><span>To</span><input type="date" id="periodATo"></label></div></div>
+            <div class="compare-versus">VS</div>
+            <div class="period-block"><div class="period-label"><span class="period-mark period-b"></span><div><strong>Period B</strong><small>Comparison period</small></div></div><div class="period-inputs"><label><span>From</span><input type="date" id="periodBFrom"></label><label><span>To</span><input type="date" id="periodBTo"></label></div></div>
+            <button class="button button-primary" id="runComparison">Compare periods <span>→</span></button>
+          </div>
+          <div class="comparison-summary" id="comparisonSummary"></div>
+          <div class="section-row"><div><h2>Metric comparison</h2><p>Original values, absolute movement, and relative change</p></div><div class="section-actions"><span class="positive-key">● Improvement</span><span class="negative-key">● Deterioration</span></div></div>
+          <article class="panel table-panel compare-table-panel"><div class="table-scroll"><table><thead><tr><th>METRIC</th><th>PERIOD A</th><th>PERIOD B</th><th>ABSOLUTE CHANGE</th><th>RELATIVE CHANGE</th><th>PERFORMANCE IMPACT</th></tr></thead><tbody id="comparisonTable"></tbody></table></div></article>
+          <div class="footnote"><span>ⓘ</span> Average durations are recomputed from individual orders in each period. Cancellation and efficiency metrics are recalculated as ratios. Percentage metrics show percentage-point movement as well as relative change. A lower time and cancellation rate are improvements; a higher service-efficiency rate is an improvement.</div>
+        </section>
+
+        <section class="page" id="page-report">
+          <div class="page-heading"><div><div class="eyebrow">REFERENCE REPORT / FULL INTERACTIVE DETAIL</div><h1>Weekly delivery performance</h1><p class="page-subtitle">All report sections recalculated from order-level records, preserving the 07:00–04:00 operational-day rule.</p></div><div class="heading-meta"><span class="date-chip">REPORT DAY · 07:00–04:00</span></div></div>
+          <div class="panel compare-picker report-picker">
+            <div class="period-block"><div class="period-label"><span class="period-mark period-a"></span><div><strong>Report period</strong><small>Business dates, inclusive</small></div></div><div class="period-inputs"><label><span>From</span><input type="date" id="reportFrom" value="2026-11-12"></label><label><span>To</span><input type="date" id="reportTo" value="2026-11-18"></label></div></div>
+            <div class="report-rule"><strong>Report-compatible day</strong><span>07:00 inclusive → 04:00 next day exclusive. Orders created 04:00–06:59 are outside this weekly-report calendar.</span></div>
+            <button class="button button-primary" id="runWeeklyReport">Refresh report <span>↻</span></button>
+          </div>
+          <div class="kpi-grid" id="weeklyKpis"></div>
+          <div class="section-row"><div><h2>Executive findings</h2><p>Automatically generated from the selected report period</p></div></div>
+          <article class="panel findings-panel" id="weeklyFindings"><div class="empty-state compact"><strong>Choose a report period</strong><span>Report findings will appear here.</span></div></article>
+          <div class="section-row"><div><h2>Brand performance</h2><p>Volume, service level, distribution times, waiting, and cancellation / rejection</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>BRAND</th><th>ORDERS</th><th>DELIVERED</th><th>DELIVERED %</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th><th>AVG WAIT</th><th>ADT EX-WAIT</th><th>WAIT %</th><th>CANCEL %</th><th>DOMINO'S REJECT %</th><th>SLA</th><th>DRIVERS</th></tr></thead><tbody id="weeklyBrandTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Branch performance & regions</h2><p>Branch-level metrics, city, and Domino’s region mapping from the reference report</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>BRAND</th><th>BRANCH</th><th>CITY</th><th>REGION CODE</th><th>REGION</th><th>ORDERS</th><th>DELIVERED</th><th>DELIVERED %</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th><th>AVG WAIT</th><th>ADT EX-WAIT</th><th>WAIT %</th><th>CANCEL %</th><th>DOMINO'S REJECT %</th><th>SLA</th><th>DRIVERS</th></tr></thead><tbody id="weeklyBranchTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Delivery stage analysis</h2><p>Average stage durations in minutes, on-time excluding wait, and delays attributable to branch waiting</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>GROUP</th><th>ORDERS</th><th>UNASSIGNED</th><th>TO PICKUP</th><th>AT PICKUP / WAIT</th><th>PICKUP HANDOFF</th><th>IN DELIVERY</th><th>AT DELIVERY</th><th>ADT INCL WAIT</th><th>ADT EX-WAIT</th><th>WAIT %</th><th>ON-TIME INCL WAIT</th><th>ON-TIME EX-WAIT</th><th>LATE DUE TO WAIT</th><th>MEDIAN ADT</th><th>P90 ADT</th><th>MEDIAN WAIT</th><th>P90 WAIT</th><th>≤30 INCL WAIT</th><th>≤30 EX-WAIT</th></tr></thead><tbody id="weeklyStepsTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Delivery company performance</h2><p>Company identity follows the reference report’s driver-prefix rules; orders without a driver are excluded from this breakdown</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>COMPANY</th><th>ORDERS</th><th>SHARE</th><th>DELIVERED</th><th>DELIVERED %</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th><th>DRIVERS</th><th>ORDERS / DRIVER</th></tr></thead><tbody id="weeklyCompanyTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>City performance</h2><p>City delivery results, Domino’s share and rejection, active brands and branches</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>CITY</th><th>ORDERS</th><th>DELIVERED</th><th>DELIVERED %</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th><th>DOMINO'S ORDERS</th><th>DOMINO'S REJECT %</th><th>DRIVERS</th><th>BRANCHES</th><th>BRANDS</th></tr></thead><tbody id="weeklyCityTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Region performance</h2><p>Regional service level and Domino’s rejection using the supplied Domino’s region codes and branch mappings</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>REGION CODE</th><th>REGION</th><th>ORDERS</th><th>DELIVERED</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>DOMINO'S ORDERS</th><th>DOMINO'S REJECT %</th><th>DRIVERS</th><th>BRANCHES</th></tr></thead><tbody id="weeklyRegionTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Company share by branch</h2><p>Which delivery partner served each branch and its contribution to branch volume</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>COMPANY</th><th>BRAND</th><th>BRANCH</th><th>CITY</th><th>REGION</th><th>COMPANY ORDERS</th><th>BRANCH ORDERS</th><th>BRANCH SHARE</th><th>DRIVERS</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th></tr></thead><tbody id="weeklyCompanyBranchTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Daily operational performance</h2><p>Daily values follow the 07:00–04:00 report day, not midnight calendar days</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>REPORT DAY</th><th>ORDERS</th><th>DELIVERED</th><th>DELIVERED %</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th><th>AVG WAIT</th><th>ADT EX-WAIT</th><th>WAIT %</th><th>DRIVERS</th></tr></thead><tbody id="weeklyDailyTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Daily driver coverage by company</h2><p>Unique drivers active for each company on each report day</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr id="weeklyDriverHead"><th>COMPANY</th><th>AVG DRIVERS</th><th>MIN</th><th>MAX</th></tr></thead><tbody id="weeklyDriverMatrix"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Brand × city</h2><p>Geographic performance for every brand / city combination</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>BRAND</th><th>CITY</th><th>ORDERS</th><th>DELIVERED</th><th>DELIVERED %</th><th>AVG TIME</th><th>ON-TIME %</th><th>LATE %</th><th>MEDIAN</th><th>P90</th><th>≤30 MIN</th><th>DOMINO'S REJECT %</th><th>DRIVERS</th></tr></thead><tbody id="weeklyBrandCityTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Best and worst branches by brand</h2><p>Only branches with at least 15 delivered orders are ranked</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>RANKING</th><th>BRAND</th><th>BRANCH</th><th>CITY</th><th>DELIVERED</th><th>AVG TIME</th><th>ON-TIME %</th><th>P90</th></tr></thead><tbody id="weeklyBestWorstTable"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Longest branch waits</h2><p>Branches ranked by average at-pickup / branch waiting duration, with a minimum of 10 delivered orders</p></div></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>BRAND</th><th>BRANCH</th><th>CITY</th><th>DELIVERED</th><th>AVG WAIT</th><th>MEDIAN WAIT</th><th>P90 WAIT</th><th>WAIT % OF TRIP</th><th>AVG DELIVERY TIME</th></tr></thead><tbody id="weeklyWaitTable"></tbody></table></div></article>
+          <div class="footnote"><span>ⓘ</span> Average stage durations are calculated from delivered orders with valid non-negative stage values. P90 is the nearest-rank 90th percentile. Company tables exclude orders without an assigned driver, matching the reference report logic. Global dashboard date and hour filters elsewhere always use creation date/time only.</div>
+        </section>
+
+        <section class="page" id="page-brands">
+          <div class="page-heading"><div><div class="eyebrow">PERFORMANCE BREAKDOWN / BRANDS</div><h1>Brands & restaurants</h1><p class="page-subtitle">Explore every restaurant detected in your imported order data.</p></div><div class="heading-meta"><span class="date-chip" id="brandEntityCount">0 entities</span></div></div>
+          <div class="entity-toolbar"><label class="entity-select-label"><span>Selected brand</span><select id="brandEntitySelect"><option value="">All brands</option></select></label><span class="entity-helper">New brands appear automatically after import.</span></div>
+          <div id="brandEntityContent"></div>
+        </section>
+
+        <section class="page" id="page-companies">
+          <div class="page-heading"><div><div class="eyebrow">PERFORMANCE BREAKDOWN / DELIVERY NETWORK</div><h1>Delivery companies</h1><p class="page-subtitle">Compare service quality and operational consistency across delivery partners.</p></div><div class="heading-meta"><span class="date-chip" id="companyEntityCount">0 entities</span></div></div>
+          <div class="entity-toolbar"><label class="entity-select-label"><span>Selected delivery company</span><select id="companyEntitySelect"><option value="">All companies</option></select></label><span class="entity-helper">New delivery partners are detected automatically.</span></div>
+          <div id="companyEntityContent"></div>
+        </section>
+
+        <section class="page" id="page-branches">
+          <div class="page-heading"><div><div class="eyebrow">PERFORMANCE BREAKDOWN / LOCATIONS</div><h1>Branch performance</h1><p class="page-subtitle">Analyze each branch and compare locations using consistent KPIs.</p></div><div class="heading-meta"><span class="date-chip" id="branchEntityCount">0 entities</span></div></div>
+          <div class="entity-toolbar"><label class="entity-select-label"><span>Selected branch</span><select id="branchEntitySelect"><option value="">All branches</option></select></label><span class="entity-helper">Branches are generated from source data.</span></div>
+          <div id="branchEntityContent"></div>
+        </section>
+
+        <section class="page" id="page-drivers">
+          <div class="page-heading"><div><div class="eyebrow">PERFORMANCE BREAKDOWN / FLEET</div><h1>Driver performance</h1><p class="page-subtitle">Review driver-level volumes, delivery speed, and fulfillment outcomes.</p></div><div class="heading-meta"><span class="date-chip" id="driverEntityCount">0 entities</span></div></div>
+          <div class="entity-toolbar"><label class="entity-select-label"><span>Selected driver</span><select id="driverEntitySelect"><option value="">All drivers</option></select></label><span class="entity-helper">Driver profiles are created from uploaded records.</span></div>
+          <div id="driverEntityContent"></div>
+        </section>
+
+        <section class="page" id="page-custom">
+          <div class="page-heading"><div><div class="eyebrow">ANALYSIS / CUSTOM WORKSPACE</div><h1>Custom analysis</h1><p class="page-subtitle">Combine brands, companies, branches and statuses into one flexible analysis. Save reusable groups.</p></div><div class="heading-meta"><span class="date-chip">MULTI-SELECT ANALYSIS</span></div></div>
+          <article class="panel custom-filter-panel">
+            <div class="custom-filter-grid">
+              <label><span>Date from</span><input type="date" id="customFrom"></label><label><span>Date to</span><input type="date" id="customTo"></label>
+              <label><span>Created hour from</span><select id="customHourFrom"></select></label><label><span>Created hour to</span><select id="customHourTo"></select></label>
+              <label class="multi-field"><span>Brands / restaurants</span><select id="customBrands" multiple size="5"></select></label>
+              <label class="multi-field"><span>Delivery companies</span><select id="customCompanies" multiple size="5"></select></label>
+              <label class="multi-field"><span>Branches</span><select id="customBranches" multiple size="5"></select></label>
+              <label class="multi-field"><span>Order statuses</span><select id="customStatuses" multiple size="5"></select></label>
+            </div>
+            <div class="custom-actions"><div class="group-save"><input id="groupName" type="text" placeholder="Name this selection (e.g. Riyadh QSR)"/><button class="button button-outline button-sm admin-only" id="saveGroup">Save group</button><select id="savedGroupSelect"><option value="">Load saved group…</option></select><button class="button button-outline button-sm" id="loadGroup">Load</button></div><button class="button button-primary" id="runCustomAnalysis">Build analysis →</button></div>
+          </article>
+          <div class="section-row"><div><h2>Visible metrics</h2><p>Choose which KPIs and stage times appear in this analysis</p></div><button class="text-button" id="selectAllMetrics">Select all / clear all</button></div>
+          <article class="panel toggle-panel" id="metricToggles"></article>
+          <div class="section-row"><div><h2>Custom results</h2><p id="customResultSubtitle">Select dimensions and build your view</p></div><div class="section-actions"><span class="muted-note">Filters use order creation time</span></div></div>
+          <div class="kpi-grid" id="customKpis"></div>
+          <div class="chart-grid"><article class="panel chart-panel"><div class="panel-head"><div><h3>Performance by selected entity</h3><span>Based on your combined selection</span></div></div><div class="chart-canvas-wrap"><canvas id="customEntityChart"></canvas></div></article><article class="panel chart-panel"><div class="panel-head"><div><h3>Selected stage profile</h3><span>Delivered orders, minutes</span></div></div><div class="chart-canvas-wrap"><canvas id="customStageChart"></canvas></div></article></div>
+          <article class="panel table-panel"><div class="panel-head table-panel-head"><div><h3>Entity breakdown</h3><span>Sort by volume, service level or delivery time</span></div><select id="customGroupBy"><option value="brand">Brand</option><option value="company">Delivery company</option><option value="branch">Branch</option><option value="city">City</option><option value="driver">Driver</option><option value="status">Status</option></select></div><div class="table-scroll"><table><thead id="customTableHead"></thead><tbody id="customTableBody"></tbody></table></div></article>
+          <div class="section-row"><div><h2>Compare two entities</h2><p>Compare different brands, providers, branches or drivers using the same order-level rules</p></div></div>
+          <article class="panel entity-compare-panel"><label><span>Dimension</span><select id="entityCompareType"><option value="brand">Brand</option><option value="company">Delivery company</option><option value="branch">Branch</option><option value="driver">Driver</option></select></label><label><span>Entity A</span><select id="entityCompareA"></select></label><label><span>Entity B</span><select id="entityCompareB"></select></label><button class="button button-outline" id="runEntityComparison">Compare entities</button></article>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>METRIC</th><th>ENTITY A</th><th>ENTITY B</th><th>ABSOLUTE CHANGE</th><th>RELATIVE CHANGE</th><th>IMPACT</th></tr></thead><tbody id="entityCompareTable"></tbody></table></div></article>
+        </section>
+
+        <section class="page" id="page-builder">
+          <div class="page-heading"><div><div class="eyebrow">REPORTING / ONE-CLICK EXTRACT</div><h1>Report builder & export</h1><p class="page-subtitle">Choose a period, apply any filter, select exactly the columns you need and download a formatted Excel workbook.</p></div><div class="heading-meta"><span class="date-chip">XLSX EXPORT</span></div></div>
+          <article class="panel export-filter-panel">
+            <div class="export-filter-grid"><label><span>Date from</span><input type="date" id="exportFrom"></label><label><span>Date to</span><input type="date" id="exportTo"></label><label><span>Created hour from</span><select id="exportHourFrom"></select></label><label><span>Created hour to</span><select id="exportHourTo"></select></label>
+              <label><span>Brand</span><select id="exportBrand"></select></label><label><span>Delivery company</span><select id="exportCompany"></select></label><label><span>Branch</span><select id="exportBranch"></select></label><label><span>Status</span><select id="exportStatus"></select></label>
+            </div>
+          </article>
+          <div class="section-row"><div><h2>Choose Excel columns</h2><p>Toggle any field on or off. Operational details only; customer-identifying fields are never exported.</p></div><button class="text-button" id="selectAllColumns">Select all / clear all</button></div>
+          <article class="panel toggle-panel" id="exportColumnToggles"></article>
+          <div class="export-summary" id="exportPreview"><strong>Ready to export</strong><span>The file contains a KPI summary sheet and a filtered order details sheet.</span></div>
+          <div class="export-actions"><button class="button button-primary" id="downloadExcel">Download Excel report ↓</button><button class="button button-outline" id="previewExport">Preview matching orders</button><span id="exportStatus" class="muted-note"></span></div>
+          <article class="panel table-panel"><div class="panel-head"><div><h3>Export preview</h3><span>First 100 matching orders</span></div></div><div class="table-scroll"><table><thead id="exportPreviewHead"></thead><tbody id="exportPreviewBody"></tbody></table></div></article>
+        </section>
+
+        <section class="page" id="page-review">
+          <div class="page-heading"><div><div class="eyebrow">READ-ONLY / PERFORMANCE REVIEW</div><h1>Review workspace</h1><p class="page-subtitle">A controlled review area for management and stakeholders. Filters and comparisons are interactive; source data and setup remain protected.</p></div><div class="heading-meta"><span class="date-chip">READ ONLY</span></div></div>
+          <div class="review-notice"><strong>Review access</strong><span>This workspace does not permit CSV imports, master-data edits, user management or changes to company mappings.</span></div>
+          <div class="kpi-grid" id="reviewKpis"></div>
+          <div class="chart-grid"><article class="panel chart-panel"><div class="panel-head"><div><h3>Daily volume</h3><span>Creation date</span></div></div><div class="chart-canvas-wrap"><canvas id="reviewTrendChart"></canvas></div></article><article class="panel chart-panel"><div class="panel-head"><div><h3>Delivery company performance</h3><span>Filtered results</span></div></div><div class="chart-canvas-wrap"><canvas id="reviewCompanyChart"></canvas></div></article></div>
+          <article class="panel table-panel"><div class="panel-head"><div><h3>Review notes</h3><span>Automatic checks based on selected data</span></div></div><div class="review-notes" id="reviewNotes"></div></article>
+        </section>
+
+        <section class="page" id="page-admin">
+          <div class="page-heading"><div><div class="eyebrow">ADMINISTRATION / MASTER DATA</div><h1>Admin & setup</h1><p class="page-subtitle">Maintain company abbreviations, brand aliases, branch locations, SLA targets and team access without editing code.</p></div><div class="heading-meta"><span class="date-chip">ADMIN CONTROL</span></div></div>
+          <div class="admin-tabs"><button class="admin-tab active" data-admin-tab="companies">Companies & prefixes</button><button class="admin-tab" data-admin-tab="branches">Branch directory</button><button class="admin-tab" data-admin-tab="brands">Brand aliases & SLA</button><button class="admin-tab" data-admin-tab="users">Users & roles</button><button class="admin-tab" data-admin-tab="audit">Audit log</button></div>
+          <div class="admin-panel active" id="admin-companies"><article class="panel admin-form-panel"><h3>Add / map delivery company abbreviation</h3><div class="admin-form-row"><label><span>Username prefix (e.g. XY-)</span><input id="newPrefix" placeholder="XY" maxlength="20"></label><label><span>Company display name</span><input id="newCompanyName" placeholder="New Delivery Partner"></label><button class="button button-primary" id="addCompanyAlias">Save mapping</button></div><div class="admin-form-row"><label><span>Provider field value</span><input id="newProviderAlias" placeholder="Provider exact name"></label><label><span>Company display name</span><input id="newProviderCompany" placeholder="Company name"></label><button class="button button-outline" id="addProviderAlias">Save provider</button></div></article><article class="panel table-panel"><div class="panel-head"><div><h3>Current username-prefix mappings</h3><span>Changes reclassify historical and future orders</span></div></div><div class="table-scroll"><table><thead><tr><th>PREFIX</th><th>COMPANY</th><th>ORDERS IN DATABASE</th><th>ACTION</th></tr></thead><tbody id="companyAliasesTable"></tbody></table></div></article><article class="panel table-panel"><div class="panel-head"><div><h3>Provider-field mappings</h3><span>Used when a driver username has no prefix</span></div></div><div class="table-scroll"><table><thead><tr><th>PROVIDER FIELD</th><th>DISPLAY AS</th><th>ACTION</th></tr></thead><tbody id="providerAliasesTable"></tbody></table></div></article></div>
+          <div class="admin-panel" id="admin-branches"><article class="panel admin-form-panel"><h3>Add a branch or update its city / region</h3><div class="admin-form-row"><label><span>Brand</span><input id="branchBrand" placeholder="Brand name"></label><label><span>Branch display name</span><input id="branchName" placeholder="Branch name"></label><label><span>City</span><input id="branchCity" placeholder="City"></label><label><span>Region</span><input id="branchRegion" placeholder="Region"></label></div><div class="admin-form-row"><label><span>Region code</span><input id="branchRegionCode" placeholder="e.g. CA"></label><label><span>Store code / alias</span><input id="branchStoreCode" placeholder="Optional code"></label><button class="button button-primary" id="addBranch">Save branch</button></div><p class="mapping-foot">The supplied Branch.xlsx contains branch names, cities and Domino’s store / region codes, but no GPS coordinates. You can add latitude / longitude to the directory later if you need pin-level mapping; the dashboard will not invent locations.</p></article><article class="panel table-panel"><div class="panel-head"><div><h3>Branch directory</h3><span id="branchDirectoryCount">—</span></div><input id="branchSearch" class="table-search" placeholder="Search brand, branch, city…"></div><div class="table-scroll"><table><thead><tr><th>BRAND</th><th>BRANCH</th><th>CITY</th><th>REGION</th><th>REGION CODE</th><th>ACTION</th></tr></thead><tbody id="branchDirectoryTable"></tbody></table></div></article></div>
+          <div class="admin-panel" id="admin-brands"><article class="panel admin-form-panel"><h3>Brand alias and SLA target</h3><div class="admin-form-row"><label><span>Source brand / alias</span><input id="brandAliasSource" placeholder="Source spelling"></label><label><span>Canonical brand name</span><input id="brandAliasTarget" placeholder="Display name"></label><button class="button button-outline" id="addBrandAlias">Save alias</button></div><div class="admin-form-row"><label><span>Brand</span><input id="slaBrand" placeholder="Brand name"></label><label><span>SLA target (minutes)</span><input id="slaMinutes" type="number" min="1" max="240" placeholder="30"></label><button class="button button-primary" id="saveSla">Save SLA</button></div></article><article class="panel table-panel"><div class="panel-head"><div><h3>Configured brand aliases and SLAs</h3><span>New brand names still appear automatically from imports</span></div></div><div class="table-scroll"><table><thead><tr><th>SETTING</th><th>SOURCE / BRAND</th><th>CANONICAL / MINUTES</th><th>ACTION</th></tr></thead><tbody id="brandSlaTable"></tbody></table></div></article></div>
+          <div class="admin-panel" id="admin-users"><article class="panel admin-form-panel"><h3>Create a team account</h3><div class="admin-form-row"><label><span>Username</span><input id="newUsername" placeholder="colleague.name"></label><label><span>Temporary password (10+ characters)</span><input id="newUserPassword" type="password" placeholder="Temporary password"></label><label><span>Role</span><select id="newUserRole"><option value="reviewer">Reviewer · read only</option><option value="admin">Admin · full access</option></select></label><button class="button button-primary" id="createUser">Create account</button></div><p class="mapping-foot">You can create a second administrator with the same editing permissions as your account. Reviewer accounts can filter and export reports but cannot upload, edit master data or manage users.</p></article><article class="panel table-panel"><div class="panel-head"><div><h3>Team access</h3><span>Temporary passwords must be changed on first login</span></div></div><div class="table-scroll"><table><thead><tr><th>USERNAME</th><th>ROLE</th><th>STATUS</th><th>CREATED</th><th>ACTION</th></tr></thead><tbody id="usersTable"></tbody></table></div></article></div>
+          <div class="admin-panel" id="admin-audit"><article class="panel table-panel"><div class="panel-head"><div><h3>Audit log</h3><span>Recent imports, user changes, settings changes and exports</span></div><button class="button button-outline button-sm" id="refreshAudit">Refresh</button></div><div class="table-scroll"><table><thead><tr><th>TIME</th><th>USER</th><th>ACTION</th><th>ENTITY</th><th>DETAILS</th></tr></thead><tbody id="auditTable"></tbody></table></div></article></div>
+        </section>
+
+        <section class="page" id="page-data">
+          <div class="page-heading"><div><div class="eyebrow">DATA MANAGEMENT / IMPORT CENTER</div><h1>Data & uploads</h1><p class="page-subtitle">Add historical exports and daily updates without losing previously imported orders.</p></div><div class="heading-meta"><span class="date-chip" id="databaseCountChip">0 stored orders</span></div></div>
+          <div class="upload-grid">
+            <article class="panel upload-panel"><div class="upload-icon">⇧</div><h2>Import delivery exports</h2><p>Select one or more CSV files. Existing <code>ext_id</code> records are updated; new orders are appended.</p><label class="dropzone" id="dropzone"><input type="file" id="csvInput" accept=".csv,text/csv" multiple /><span class="drop-icon">＋</span><strong>Drop CSV files here or <u>browse files</u></strong><small>Multiple files supported · UTF-8 · CSV format</small></label><div class="upload-note"><span>♢</span><span>Customer names, phone numbers, OTPs, tracking links, and personal address fields are excluded from storage.</span></div><div class="upload-progress" id="uploadProgress" hidden><div class="progress-top"><strong id="progressTitle">Preparing import…</strong><span id="progressText">0%</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div class="progress-sub" id="progressSub">Please keep this tab open during import.</div></div><div class="import-result" id="importResult" hidden></div></article>
+            <article class="panel data-health-panel"><div class="panel-head"><div><h3>Data health</h3><span>Quality checks from stored records</span></div><span class="health-status" id="healthStatus">AWAITING DATA</span></div><div class="health-score" id="healthScore"><strong>—</strong><span>quality checks</span></div><div class="health-list" id="healthList"><div class="health-row"><span class="health-indicator neutral"></span><span>Import a CSV to run data quality checks.</span></div></div></article>
+          </div>
+          <div class="section-row"><div><h2>Detected field mapping</h2><p>Auto-detected from CSV headers. Adjust these mappings for your next upload if needed.</p></div><button class="button button-outline button-sm" id="saveMapping">Save mapping</button></div>
+          <article class="panel mapping-panel"><div class="mapping-grid" id="mappingGrid"><div class="empty-state compact"><strong>No CSV headers detected</strong><span>Your detected source columns will appear here after the first import.</span></div></div><div class="mapping-foot">The importer prefers <code>ext_id</code> as the unique order key. Date and hourly filtering always uses the order creation date/time columns, not delivery or stage timestamps.</div></article>
+          <div class="section-row"><div><h2>Import history</h2><p>Files processed in this browser workspace</p></div><button class="text-button" id="exportData">Export filtered orders ↓</button></div>
+          <article class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>FILE</th><th>IMPORTED AT</th><th>ROWS READ</th><th>NEW ORDERS</th><th>UPDATED / DUPLICATES</th><th>SKIPPED / LINKED</th><th>STATUS</th></tr></thead><tbody id="importHistoryTable"></tbody></table></div><div class="empty-state" id="historyEmpty"><strong>No additional uploads yet</strong><span>Future CSV uploads will appear here. October and November history is already loaded.</span></div></article>
+          <div class="data-warning"><strong>Storage note</strong><p>Orders, users, mappings, and saved groups are stored in the local SQLite database on the computer running the backend. Accounts share this database when they connect to the same hosted server. Back up the data/logistics.sqlite3 file and source CSV exports regularly. Use HTTPS, strong account passwords, server backups, and a restricted network before publishing this service online.</p></div>
+        </section>
+      </div>
+      <footer class="app-footer"><span>© 2026 DASH LOGISTICS</span><span>From anywhere to any where <i>•</i> Logistics intelligence</span></footer>
+    </main>
+  </div>
+  <div class="login-screen" id="loginScreen"><form class="login-card" id="loginForm"><div class="brand-lockup login-lockup"><div class="brand-mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M15 9h15c14 0 25 10 25 23S44 55 30 55H15z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/><path d="M10 32h31m-10-10 10 10-10 10" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="brand-name">Dash Logistics</div><div class="brand-sub">From anywhere to any where</div></div></div><div class="eyebrow">SECURE WORKSPACE</div><h1>Sign in to your dashboard</h1><p>Access is controlled by your team administrator.</p><label><span>Username</span><input id="loginUsername" autocomplete="username" required></label><label><span>Password</span><input id="loginPassword" type="password" autocomplete="current-password" required></label><button class="button button-primary" type="submit" id="loginSubmit">Sign in →</button><div class="login-error" id="loginError"></div><small>Open this page through <b>http://127.0.0.1:8000</b> after starting run_dashboard.bat. Do not open index.html directly. First login requires a password change.</small></form></div>
+  <div class="modal-backdrop" id="passwordModal" hidden><form class="modal-card" id="passwordForm"><div class="eyebrow">ACCOUNT SECURITY</div><h2>Change your password</h2><p>Use a password with at least 10 characters.</p><label><span>Current password</span><input id="currentPassword" type="password" required></label><label><span>New password</span><input id="newPassword" type="password" minlength="10" required></label><label><span>Confirm new password</span><input id="confirmPassword" type="password" minlength="10" required></label><div class="modal-actions"><button class="button button-outline" type="button" id="cancelPassword">Cancel</button><button class="button button-primary" type="submit">Update password</button></div></form></div>
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+  <input type="file" id="hiddenCsvInput" accept=".csv,text/csv" multiple hidden />
+  <script type="module" src="./app.js?v=3.0.0"></script>
+</body>
+</html>

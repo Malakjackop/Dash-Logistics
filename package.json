@@ -1,0 +1,7 @@
+{
+  "name": "dash-logistics-performance-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, multi-user logistics performance dashboard with SQLite storage"
+}

@@ -1,0 +1,14 @@
+# Database files (recreated automatically on first run from orders.ndjson.gz)
+data/*.sqlite3
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+*.sqlite3
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Environment / OS
+.env
+.DS_Store
+Thumbs.db
